@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 🎂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- balon -->
+
+<div class="balloon">🎈</div>
+<div class="balloon">🎈</div>
+<div class="balloon">🎈</div>
+<div class="balloon">🎈</div>
+
+<div class="gift1">🎁</div>
+<div class="gift2">🎁</div>
+
+<!-- bintang -->
+
+<div class="star" style="top:10%;left:15%">✨</div>
+<div class="star" style="top:30%;left:80%">✨</div>
+<div class="star" style="top:50%;left:25%">✨</div>
+<div class="star" style="top:70%;left:60%">✨</div>
+<div class="star" style="top:20%;left:50%">✨</div>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">
+🎵
+</button>
+
+<!-- PEMBUKA -->
+<section class="page active" id="welcome">
+
+<div class="container">
+<h1>🎂 Happy Birthday 🎂</h1>
+<p>ada sesuatu spesial buat kamu...</p>
+
+<button onclick="startGift()">
+Buka Hadiah
+</button>
+
+</div>
+
+</section>
+
+<!-- GAME -->
+<section class="page" id="game">
+
+<div class="container">
+
+<h2>⭐ Tangkap Bintang ⭐</h2>
+
+<p>
+Klik bintang sebanyak 10 sebelum waktu habis!
+</p>
+
+<div class="game-area">
+
+<div id="starGame">⭐</div>
+
+<div class="scoreBox">
+
+<p>Skor: <span id="score">0</span></p>
+
+<p>Waktu: <span id="timer">15</span></p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SURAT -->
+<section class="page" id="letter">
+
+<div class="container letter">
+
+<h2>💌 Surat Untuk Kamu</h2>
+
+<p>
+
+Hari ini adalah hari yang paling spesial, karena hari ini orang yang paling aku sayang lahir ke dunia. Selamat bertambah usia yaa. Semoga di umur yang baru ini kamu selalu diberikan kesehatan, kebahagiaan, rezeki yang lancar, dan semua impian yang lagi kamu perjuangkan bisa tercapai satu per satu. Makasih ya udah hadir di hidup aku. Siapa sangka, dari sebuah perkenalan lewat layar, sekarang kamu jadi seseorang yang paling berarti buat aku. ✨
+
+</p>
+
+<button onclick="nextPage('gallery')">
+Lanjut
+</button>
+
+</div>
+
+</section>
+
+<!-- FOTO -->
+<section class="page" id="gallery">
+
+<div class="container">
+
+<h2>📸 Kenangan</h2>
+
+<div class="photos">
+
+<img src="foto/foto1.jpeg">
+<img src="foto/foto2.jpeg">
+<img src="foto/foto3.jpeg">
+<img src="foto/foto4.jpeg">
+
+</div>
+
+<button onclick="nextPage('end')">
+Lanjut
+</button>
+
+</div>
+
+</section>
+
+<!-- PENUTUP -->
+<section class="page" id="end">
+
+<div class="container letter">
+
+<h1>❤️</h1>
+
+<h2>Happy Birthday</h2>
+
+<p>
+
+Terima kasih karena sudah menjadi bagian dari hidup aku. Aku sayang banget sama kamu, lebih dari yang bisa aku ungkapin lewat kata-kata. Semoga hari ini penuh dengan kebahagiaan, tawa, dan semua hal yang kamu suka. dan semoga apa pun yang sedang kita jalani sekarang bisa membawa kita ke pertemuan yang selama ini kita impikan. Sampai saat itu tiba, aku akan tetap ada, tetap mendukung kamu. I love you, today, tomorrow, and every day after that.<br><br>
+Happy Birthday, my favorite person. Semoga aku selalu bisa jadi rumah yang bikin kamu merasa tenang, dan semoga kamu selalu jadi alasan terindah yang Allah hadirkan dalam hidup aku. ❤️🎂🤍
+
+
+</p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
